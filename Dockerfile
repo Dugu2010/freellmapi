@@ -21,6 +21,7 @@ COPY cli/package.json ./cli/
 
 # The lockfile predates the Filebase S3 dependency. Use npm install here so the
 # dependency graph is reconciled from package.json during the image build.
+RUN echo "=== DUGU2010 FREELLMAPI CUSTOM DOCKER BUILD ==="
 RUN npm install
 
 FROM deps AS build
